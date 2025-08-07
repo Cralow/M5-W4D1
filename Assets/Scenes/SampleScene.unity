@@ -727,9 +727,6 @@ MonoBehaviour:
     - gravel sound 1
     - gravel sound 2
     - gravel sound 3
-  - LayerName: Gravel
-    LayerIndex: 7
-    SoundClips: []
 --- !u!4 &1422282481
 Transform:
   m_ObjectHideFlags: 0
